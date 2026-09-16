@@ -32,6 +32,7 @@ boto==2.49.0
 Bottleneck @ file:///C:/ci/bottleneck_1607557040328/work
 brotlipy==0.7.0
 cached-property @ file:///tmp/build/80754af9/cached-property_1600785575025/work
+category-encoders==2.6.4
 certifi==2021.10.8
 cffi @ file:///C:/ci/cffi_1625831756778/work
 chardet @ file:///C:/ci/chardet_1607706937985/work
@@ -159,7 +160,7 @@ pathspec==0.7.0
 patsy==0.5.2
 pep8==1.7.1
 pexpect @ file:///tmp/build/80754af9/pexpect_1605563209008/work
-phik @ file:///home/conda/feedstock_root/build_artifacts/phik_1615724006677/work
+phik==0.12.5
 pickleshare @ file:///tmp/build/80754af9/pickleshare_1606932040724/work
 Pillow==8.4.0
 pkginfo==1.7.1
